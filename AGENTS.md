@@ -2,15 +2,15 @@
 
 ## Project & Layout
 - Stack: C#, .NET 11, Windows App SDK, WinUI.
-- App project directory: `<path/to/App.csproj>`
-- Localization resources: `<path/to/Strings/en-US/Resources.resw>`, `<path/to/Strings/ja-JP/Resources.resw>`
+- App project directory: `Hachiman/Hachiman.csproj`
+- Localization resources: `Hachiman/Strings/en-US/Resources.resw`, `Hachiman/Strings/ja-JP/Resources.resw`
 - Do not manually edit `bin/`, `obj/`, or compiler-generated XAML/C# files.
 
 ## Commands
-- Restore: `dotnet restore <path/to/SolutionOrProject.sln>`
-- Build: `dotnet build <path/to/App.csproj> -c Debug -p:Platform=x64`
-- Test: `dotnet test <path/to/Tests.csproj> --no-build`
-- Format check: `dotnet format <path/to/SolutionOrProject.slnx> --verify-no-changes`
+- Restore: `dotnet restore Hachiman.slnx`
+- Build: `dotnet build Hachiman.slnx -c Debug -p:Platform=x64`
+- Test: `dotnet test Hachiman.Test/Hachiman.Test.csproj --no-build`
+- Format check: `dotnet format Hachiman.slnx --verify-no-changes`
 
 ## WinUI & XAML Guidelines
 - Prefer native WinUI 3 controls and built-in `ThemeResource` styling; preserve light, dark, and high-contrast support.
