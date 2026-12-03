@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Hachiman (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Hachiman (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

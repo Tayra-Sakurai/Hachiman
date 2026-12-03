@@ -9,4 +9,11 @@
     <File Path=".editorconfig" />
     <File Path="nuget.config" />
   </Folder>
+  <Project Path="Hachiman/Hachiman.csproj" Id="f04d3642-b2b2-49a1-8817-5ae2ff843c47">
+    <Platform Solution="*|ARM64" Project="ARM64" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+    <Deploy />
+  </Project>
+  <Project Path="Hikone/Hikone.csproj" Id="b5c6a70c-84d3-479a-ab9a-a7ef312501ad" />
 </Solution>
